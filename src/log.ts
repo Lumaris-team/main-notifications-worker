@@ -1,5 +1,5 @@
 // Structured JSON logging — same convention as the other Lumaris workers.
-const NAME = "worker_name";
+const NAME = "main-notifications-worker";
 
 export type LogFields = Record<string, unknown>;
 
